@@ -2,7 +2,7 @@
 
 Olá! Eu sou Guilherme Henrique Braga e Silva
 
-**Data Engineer** formado pela **PUC Minas**, atualmente atuando na **Ethercity** no desenvolvimento de soluções escaláveis para pipelines e plataformas de dados. Tenho experiência na construção de pipelines **ETL/ELT**, automação de processos e ingestão de dados **estruturados e não estruturados**.
+**Data Engineer** formado pela **PUC Minas**, atualmente atuando no **Inter** no desenvolvimento de soluções escaláveis para pipelines e plataformas de dados. Tenho experiência na construção de pipelines **ETL/ELT**, automação de processos e ingestão de dados **estruturados e não estruturados**.
 
 ---
 
